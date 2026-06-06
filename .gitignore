@@ -1,0 +1,47 @@
+# Environment Variables
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+chroma_db/
+.venv/
+venv/
+
+# Java
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+.idea/
+*.iml
+
+# Node
+node_modules/
+frontend/dist/
+frontend/build/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.iml
